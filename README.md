@@ -1,6 +1,6 @@
 # Terms of Use
 
-**App:** Paraphrase Tool & AI Detector, formerly Rephrase AI
+**App:** Paraphrase Tool & AI Detector, formerly Rephrase AI  
 **Effective date:** December 17, 2026
 
 These Terms are an agreement between you and the developer named as the seller on the app's App Store page ("we" and "us"). By using the app, you accept them. If you do not agree, please do not use the app.
